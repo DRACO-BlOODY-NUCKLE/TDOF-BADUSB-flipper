@@ -1,6 +1,4 @@
-REM Author: weblimanou
-REM Description: launch a fullscreen youtube video
-REM Version: 1.0
+
 DELAY 500
 GUI r
 DELAY 500
